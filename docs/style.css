@@ -1,11 +1,11 @@
 :root {
-  --bg: #0f0f0f;
-  --fg: #e6e6e6;
-  --accent: #dcdcdc;
-  --on-accent: #141414;
-  --surface: #191919;
-  --muted: #8f8f8f;
-  --line: #2e2e2e;
+  --bg: #161616;
+  --fg: #e8e8e8;
+  --accent: #d8d8d8;
+  --on-accent: #161616;
+  --surface: #1e1e1e;
+  --muted: #909090;
+  --line: #303030;
   --radius: 20px;
 }
 
@@ -65,6 +65,9 @@ body {
   border-radius: var(--radius);
   padding: 13px 22px;
   cursor: pointer;
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
   transition: background 0.18s, border-color 0.18s;
 }
 
@@ -221,7 +224,7 @@ main {
 }
 
 .panel-diff .add {
-  color: #a8c8a8;
+  color: var(--fg);
 }
 
 .panel-line.ai p {
