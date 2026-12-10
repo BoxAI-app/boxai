@@ -1,5 +1,7 @@
 # CAI
 
+**Latest version: v1.2.5** · [Release notes](https://github.com/efebabupcdebabu-design/cai/releases/latest) · [Landing page](https://efebabupcdebabu-design.github.io/cai/)
+
 Two Windows builds. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. No account, no sign-in, no API key, nothing uploaded.
 
 ## Downloads
