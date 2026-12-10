@@ -1,6 +1,6 @@
 # BoxAI
 
-**Latest version: v1.3.2** · [Release notes](https://github.com/efebabupcdebabu-design/boxai/releases/latest) · [Landing page](https://efebabupcdebabu-design.github.io/boxai/)
+**Latest version: v1.3.3** · [Release notes](https://github.com/BoxAI-app/boxai/releases/latest) · [Landing page](https://boxai-app.github.io/boxai/)
 
 Two Windows builds. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. No account, no sign-in, no API key, nothing uploaded.
 
@@ -8,8 +8,8 @@ Two Windows builds. Everything runs on your own PC with [Ollama](https://ollama.
 
 | File | Size | What it is |
 |---|---|---|
-| [BoxAI.exe](https://github.com/efebabupcdebabu-design/boxai/releases/latest/download/BoxAI.exe) | 105 MB | **For Windows** - the agent: chat, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
-| [BoxAIMobile.exe](https://github.com/efebabupcdebabu-design/boxai/releases/latest/download/BoxAIMobile.exe) | 105 MB | **For Mobile** - runs on the same PC, starts the phone chat server and shows the link you open on your phone. Chat only: no files, no commands. |
+| [BoxAI.exe](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAI.exe) | 105 MB | **For Windows** - the agent: chat, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [BoxAIMobile.exe](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAIMobile.exe) | 105 MB | **For Mobile** - runs on the same PC, starts the phone chat server and shows the link you open on your phone. Chat only: no files, no commands. |
 
 Both are Windows programs. BoxAIMobile.exe runs on the PC and hands the phone a link; nothing runs the model on the phone itself.
 
