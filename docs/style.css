@@ -136,28 +136,17 @@ main {
   letter-spacing: 0;
 }
 
-.specs {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 12px;
-  padding: 0;
-  margin: 0;
-}
-
-.specs li {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  background: var(--surface);
+.limits {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 0;
+  padding: 9px 20px;
   border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 14px 18px;
-}
-
-.specs span {
-  font-size: 13px;
-  color: var(--muted);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 17px;
 }
 
 .hero-panel {
