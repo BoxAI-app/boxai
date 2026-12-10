@@ -129,6 +129,13 @@ main {
   gap: 14px;
 }
 
+.gh-note {
+  margin: 2px 0 0;
+  font-size: 15px;
+  color: var(--accent);
+  letter-spacing: 0;
+}
+
 .specs {
   list-style: none;
   display: grid;
