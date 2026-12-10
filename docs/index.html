@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="CAI is a local AI agent for Windows. It edits real files, runs commands you approve, searches the web, reads images and previews the HTML it builds. Powered by Qwen 3.5 on your own PC."
+    />
+    <title>CAI — your own AI agent</title>
+    <link rel="icon" href="logo.png" />
+    <link rel="apple-touch-icon" href="logo.png" />
+    <meta name="theme-color" content="#0f0f0f" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top"><img src="logo.png" alt="" class="brand-logo" />CAI</a>
+      <button id="download" class="btn primary" type="button">Download</button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>Your own AI agent, on your own machine</h1>
+          <p class="lede">
+            CAI writes code into real files, runs terminal commands after asking, searches the web, reads the
+            images you send and shows the HTML it builds. Nothing leaves your PC and no account is needed.
+          </p>
+          <div class="dl-block">
+            <div class="dl-title">Get it on GitHub</div>
+            <div class="dl-row">
+              <button id="downloadRepo" class="btn primary big" type="button">Download CAI</button>
+              <button id="downloadMobile" class="btn big" type="button">CAIMobile.exe</button>
+            </div>
+          </div>
+          <ul class="specs">
+            <li><span>Model</span><strong>Qwen 3.5 · qwen3.5:9b</strong></li>
+            <li><span>Runs on</span><strong>Windows · your PC</strong></li>
+            <li><span>Account</span><strong>None</strong></li>
+            <li><span>Limits</span><strong>Unlimited</strong></li>
+          </ul>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-head">
+            <img src="logo.png" alt="" class="panel-logo" />CAI
+            <span class="panel-run">running</span>
+          </div>
+          <div class="panel-line user">Make a page with a red heading and three bullets</div>
+          <div class="panel-line ai">
+            <img src="qwen.svg" alt="" class="panel-qwen" />
+            <div>
+              <div class="panel-diff">
+                <span class="add">+ &lt;h1 style="color:red"&gt;Hello&lt;/h1&gt;</span>
+                <span class="add">+ &lt;li&gt;Runs locally&lt;/li&gt;</span>
+                <span class="add">+ &lt;li&gt;No API key&lt;/li&gt;</span>
+              </div>
+              <p>Wrote index.html. Press Preview to see it.</p>
+            </div>
+          </div>
+          <div class="panel-foot">
+            <img src="qwen.svg" alt="" />Qwen 3.5 on Ollama · nothing uploaded
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Anything</h2>
+        <div class="grid">
+          <div class="card"><h3>Coding that finishes the job</h3><p>Reads the file first, edits the exact lines, then runs it and reports what actually happened.</p></div>
+          <div class="card"><h3>Real file work</h3><p>Create, edit and search files in a folder you choose. Every change shows a diff.</p></div>
+          <div class="card"><h3>Commands you approve</h3><p>Ask every time, or give full access — your call in settings.</p></div>
+          <div class="card"><h3>Live HTML preview</h3><p>Generated pages open in a sandboxed panel with a code tab.</p></div>
+          <div class="card"><h3>Photos in and out</h3><p>Send an image to read it, or ask for a photo and it lands in the chat.</p></div>
+          <div class="card"><h3>Phone chatbot</h3><p>CAIMobile.exe serves the same model to your phone on your Wi-Fi.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>CAI runs locally with Ollama. Builds are published on GitHub Releases.</footer>
+    <script src="app.js"></script>
+  </body>
+</html>
