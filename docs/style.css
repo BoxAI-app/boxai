@@ -539,6 +539,26 @@ main {
   font-weight: 450;
 }
 
+.link-btn {
+  margin-top: 26px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  padding: 6px 4px;
+  cursor: pointer;
+}
+
+.link-btn:hover {
+  color: var(--ink);
+}
+
 footer {
   border-top: 1px solid var(--line);
   margin-top: 96px;
@@ -587,10 +607,6 @@ footer {
 }
 
 /* ---- Model info sheet ---- */
-.top-info {
-  margin-left: auto;
-}
-
 .sheet {
   position: fixed;
   inset: 0;
