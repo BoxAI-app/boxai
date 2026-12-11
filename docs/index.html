@@ -11,32 +11,41 @@
     <link rel="icon" href="logo.png" />
     <link rel="apple-touch-icon" href="logo.png" />
     <meta name="theme-color" content="#ffffff" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-
     <header class="topbar">
       <a class="brand" href="#top"><img src="logo.png" alt="" class="brand-logo" />BoxAI</a>
-      <a class="btn small" href="https://github.com/BoxAI-app/boxai">GitHub</a>
+      <nav class="nav">
+        <a href="#offer">Offer</a>
+        <a href="#features">Features</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn ghost" href="https://github.com/BoxAI-app/boxai">GitHub</a>
+        <a class="btn dark" href="https://github.com/BoxAI-app/boxai">Download</a>
+      </div>
     </header>
 
     <main id="top">
       <section class="hero">
-        <div class="hero-copy">
-          <h1>Your own AI agent, on your own machine</h1>
-          <p class="lede">
-            BoxAI writes code into real files, runs terminal commands after asking, searches the web, reads the
-            images you send and shows the HTML it builds. The app signs you in with a code sent to your email, and
-            your chats and files never leave your PC.
-          </p>
-          <div class="dl-block">
-            <a id="downloadGithub" class="btn primary big" href="https://github.com/BoxAI-app/boxai">Download From GitHub</a>
-            <p class="gh-note">Windows build: BoxAI.exe · <span data-version>v1.5.4</span></p>
-          </div>
-          <div class="limit-row">
-            <p class="limits">No Limits</p>
-            <p class="limits">Windows PC only</p>
-          </div>
+        <p class="eyebrow">Local agent · Windows PC</p>
+        <h1>Your own <span class="fade">AI agent</span>, on your own machine</h1>
+        <p class="lede">
+          BoxAI writes code into real files, runs terminal commands after asking, searches the web, reads the
+          images you send and shows the HTML it builds. The app signs you in with a code sent to your email, and
+          your chats and files never leave your PC.
+        </p>
+        <div class="cta-row">
+          <a id="downloadGithub" class="btn dark big" href="https://github.com/BoxAI-app/boxai"
+            >Download From GitHub <span class="arrow">→</span></a
+          >
+          <span class="gh-note">BoxAI.exe · <span data-version>v1.5.4</span></span>
+        </div>
+        <div class="limit-row">
+          <span class="limits">No Limits</span>
+          <span class="limits">Windows PC only</span>
         </div>
 
         <div class="hero-panel glass">
@@ -62,7 +71,17 @@
         </div>
       </section>
 
-      <section class="offer">
+      <div class="marquee" aria-hidden="true">
+        <div class="track">
+          <span>CODE</span><i>✳</i><span class="fade">FILES</span><i>✳</i><span>COMMANDS</span><i>✳</i>
+          <span class="fade">WEB SEARCH</span><i>✳</i><span>PREVIEW</span><i>✳</i><span class="fade">LOCAL</span><i>✳</i>
+          <span>CODE</span><i>✳</i><span class="fade">FILES</span><i>✳</i><span>COMMANDS</span><i>✳</i>
+          <span class="fade">WEB SEARCH</span><i>✳</i><span>PREVIEW</span><i>✳</i><span class="fade">LOCAL</span><i>✳</i>
+        </div>
+      </div>
+
+      <section id="offer" class="offer">
+        <p class="eyebrow">Built for your PC</p>
         <div class="offer-card glass">
           <h2>What We Offer</h2>
           <p class="offer-text">
@@ -79,7 +98,8 @@
         </div>
       </section>
 
-      <section class="block">
+      <section id="features" class="block">
+        <p class="eyebrow">Everything it does</p>
         <h2>Do Anything You Want</h2>
         <div class="grid">
           <div class="card glass"><h3>Coding that finishes the job</h3><p>Reads the file first, edits the exact lines, then runs it and reports what actually happened.</p></div>
