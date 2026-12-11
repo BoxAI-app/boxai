@@ -319,6 +319,62 @@ main {
   margin: 12px 0 0;
 }
 
+.panel-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fbfbfc;
+  color: #767b84;
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.panel-status i {
+  width: 1px;
+  height: 12px;
+  background: var(--line);
+}
+
+.panel-status .grow {
+  flex: 1;
+}
+
+.panel-status b {
+  font-weight: 700;
+}
+
+.panel-status .add {
+  color: #1f8a4c;
+}
+
+.panel-status .del {
+  color: #c9372c;
+}
+
+.panel-status img {
+  width: 13px;
+  height: 13px;
+  vertical-align: -2px;
+}
+
+.panel-status .dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #1f8a4c;
+}
+
+.panel-status .kbd {
+  color: #9aa0aa;
+  letter-spacing: 0.4px;
+}
+
 .panel-foot {
   display: flex;
   align-items: center;
