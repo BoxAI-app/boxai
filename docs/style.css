@@ -467,6 +467,72 @@ main {
   text-wrap: pretty;
 }
 
+/* ---- Models ---- */
+.models {
+  margin-top: 96px;
+  text-align: center;
+}
+
+.models h2 {
+  margin: 0 0 30px;
+  font-size: clamp(38px, 4.8vw, 62px);
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -0.06em;
+}
+
+.model-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(228px, 1fr));
+  gap: 14px;
+  text-align: left;
+}
+
+.model {
+  display: grid;
+  grid-template-columns: 28px auto;
+  align-items: center;
+  column-gap: 11px;
+  row-gap: 3px;
+  padding: 18px 20px;
+}
+
+.model-logo {
+  grid-row: span 2;
+  display: block;
+}
+
+.model-logo svg {
+  display: block;
+}
+
+.model-tag {
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.model-size {
+  justify-self: start;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 1px 9px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.model-note {
+  grid-column: 2;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 450;
+}
+
 footer {
   border-top: 1px solid var(--line);
   margin-top: 96px;
