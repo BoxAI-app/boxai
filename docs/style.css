@@ -1,26 +1,65 @@
 :root {
-  --bg: #161616;
-  --fg: #e8e8e8;
-  --accent: #d8d8d8;
-  --on-accent: #161616;
-  --surface: #1e1e1e;
-  --muted: #909090;
-  --line: #303030;
-  --radius: 20px;
+  --bg: #17181b;
+  --fg: #eef0f3;
+  --accent: #f4f6f9;
+  --on-accent: #17181b;
+  --muted: #a7adb8;
+  --line: rgba(255, 255, 255, 0.14);
+  --radius: 22px;
 }
 
 * {
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
-  background: var(--bg);
+  background: linear-gradient(180deg, #1b1c20, #131417);
   color: var(--fg);
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
   font-size: 19px;
   font-weight: 700;
   line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Soft colour behind the glass: the page stays grey, the light behind it does not. */
+.glow {
+  position: fixed;
+  inset: -20vmax;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(38vmax 38vmax at 22% 18%, rgba(122, 146, 255, 0.5), transparent 62%),
+    radial-gradient(34vmax 34vmax at 80% 12%, rgba(255, 148, 196, 0.42), transparent 62%),
+    radial-gradient(40vmax 40vmax at 74% 82%, rgba(88, 214, 196, 0.4), transparent 62%),
+    radial-gradient(34vmax 34vmax at 16% 84%, rgba(255, 196, 120, 0.34), transparent 62%);
+  filter: blur(70px);
+  animation: drift 26s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+  from {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(2%, 2%, 0) scale(1.08);
+  }
+}
+
+.glass {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  -webkit-backdrop-filter: blur(26px) saturate(150%);
+  backdrop-filter: blur(26px) saturate(150%);
+  box-shadow:
+    0 26px 70px rgba(0, 0, 0, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
 }
 
 .topbar {
@@ -31,9 +70,10 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  padding: 18px 26px;
-  background: color-mix(in srgb, var(--bg) 90%, transparent);
-  backdrop-filter: blur(10px);
+  padding: 16px 26px;
+  background: rgba(23, 24, 27, 0.55);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
   border-bottom: 1px solid var(--line);
 }
 
@@ -43,8 +83,6 @@ body {
   gap: 11px;
   color: var(--accent);
   font-size: 24px;
-  font-weight: 700;
-  letter-spacing: 0;
   text-decoration: none;
 }
 
@@ -60,83 +98,87 @@ body {
   font-size: 17px;
   font-weight: 700;
   color: var(--fg);
-  background: var(--surface);
+  background: rgba(255, 255, 255, 0.07);
   border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 13px 22px;
+  border-radius: 999px;
+  padding: 12px 22px;
   cursor: pointer;
   display: inline-block;
   text-decoration: none;
   text-align: center;
-  transition: background 0.18s, border-color 0.18s;
+  transition: transform 0.18s, background 0.18s, border-color 0.18s;
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.13);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-1px);
+}
+
+.btn.small {
+  font-size: 15px;
+  padding: 9px 18px;
 }
 
 .btn.primary {
-  background: var(--accent);
+  background: linear-gradient(135deg, #ffffff, #dfe4ee);
   color: var(--on-accent);
-  border-color: var(--accent);
+  border-color: transparent;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
 }
 
 .btn.primary:hover {
-  background: color-mix(in srgb, var(--accent) 88%, var(--bg));
+  background: linear-gradient(135deg, #ffffff, #f3f5f9);
 }
 
 .btn.big {
   font-size: 20px;
-  padding: 17px 30px;
+  padding: 17px 34px;
 }
 
 main {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 56px 26px 26px;
+  padding: 64px 26px 26px;
 }
 
 .hero {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 32px;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 34px;
   align-items: center;
 }
 
 .hero h1 {
-  font-size: 52px;
-  line-height: 1.1;
-  margin: 0 0 16px;
-  color: var(--accent);
-  letter-spacing: 0;
+  font-size: 54px;
+  line-height: 1.08;
+  margin: 0 0 18px;
+  letter-spacing: -0.5px;
+  background: linear-gradient(100deg, #ffffff 10%, #dfe3ea 45%, #b8c7ff 78%, #ffc4dc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .lede {
   font-size: 21px;
   color: var(--muted);
-  max-width: 60ch;
+  max-width: 58ch;
   margin: 0 0 30px;
 }
 
 .dl-block {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  margin-bottom: 30px;
-}
-
-.dl-title {
-  font-size: 17px;
-  color: var(--accent);
-}
-
-.dl-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 28px;
 }
 
 .gh-note {
-  margin: 2px 0 0;
+  margin: 0;
   font-size: 15px;
-  color: var(--accent);
-  letter-spacing: 0;
+  color: var(--muted);
 }
 
 .limit-row {
@@ -146,27 +188,20 @@ main {
 }
 
 .limits {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin: 4px 0 0;
+  margin: 0;
   padding: 9px 20px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: var(--surface);
+  background: rgba(255, 255, 255, 0.06);
   color: var(--accent);
-  font-size: 17px;
+  font-size: 16px;
 }
 
 .hero-panel {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 26px;
   padding: 20px;
-  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.45);
 }
 
 .panel-head {
@@ -193,12 +228,12 @@ main {
 
 .panel-line {
   font-size: 16px;
-  border-radius: var(--radius);
+  border-radius: 16px;
   padding: 13px 16px;
 }
 
 .panel-line.user {
-  background: var(--bg);
+  background: rgba(255, 255, 255, 0.06);
   border: 1px solid var(--line);
   margin-left: 34px;
 }
@@ -207,7 +242,6 @@ main {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  background: color-mix(in srgb, var(--bg) 60%, var(--surface));
 }
 
 .panel-qwen {
@@ -223,14 +257,14 @@ main {
   gap: 2px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: var(--bg);
+  background: rgba(0, 0, 0, 0.22);
   padding: 12px 14px;
   font-family: Consolas, 'Cascadia Mono', monospace;
   font-size: 14px;
 }
 
 .panel-diff .add {
-  color: var(--fg);
+  color: #b8f0d8;
 }
 
 .panel-line.ai p {
@@ -252,14 +286,56 @@ main {
   height: 16px;
 }
 
+.offer {
+  margin-top: 76px;
+}
+
+.offer-card {
+  padding: 46px 44px;
+  text-align: center;
+}
+
+.offer-card h2 {
+  margin: 0 0 14px;
+  font-size: 40px;
+  letter-spacing: -0.5px;
+  background: linear-gradient(100deg, #ffffff, #dfe3ea 50%, #ffd0a8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.offer-text {
+  margin: 0 auto 28px;
+  max-width: 44ch;
+  font-size: 24px;
+  color: var(--fg);
+}
+
+.offer-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.offer-chips span {
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 16px;
+  color: var(--accent);
+}
+
 .block {
-  margin-top: 64px;
+  margin-top: 76px;
 }
 
 .block h2 {
   font-size: 28px;
   color: var(--accent);
-  margin: 0 0 20px;
+  margin: 0 0 22px;
 }
 
 .grid {
@@ -269,15 +345,13 @@ main {
 }
 
 .card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
   padding: 22px;
-  transition: border-color 0.18s;
+  transition: transform 0.18s, border-color 0.18s;
 }
 
 .card:hover {
-  border-color: color-mix(in srgb, var(--line) 40%, var(--accent));
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.3);
 }
 
 .card h3 {
@@ -293,7 +367,7 @@ main {
 
 footer {
   border-top: 1px solid var(--line);
-  margin-top: 64px;
+  margin-top: 76px;
   padding: 24px 26px;
   color: var(--muted);
   font-size: 15px;
@@ -305,10 +379,32 @@ footer {
   }
 
   .hero h1 {
-    font-size: 36px;
+    font-size: 38px;
   }
 
   .btn.big {
     width: 100%;
+  }
+
+  .dl-block {
+    align-items: stretch;
+  }
+
+  .offer-card {
+    padding: 34px 24px;
+  }
+
+  .offer-card h2 {
+    font-size: 32px;
+  }
+
+  .offer-text {
+    font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glow {
+    animation: none;
   }
 }
