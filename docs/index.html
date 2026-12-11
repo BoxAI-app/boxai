@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="BoxAI is a local AI agent for Windows. It edits real files, runs commands you approve, searches the web, reads images and previews the HTML it builds. Powered by Qwen 3.5 on your own PC."
+      content="BoxAI is a free, unlimited local AI agent for Windows. No malware, no virus, open source, trusted AI model. It edits real files, runs commands you approve, searches the web and previews the HTML it builds."
     />
     <title>BoxAI — your own AI agent</title>
     <link rel="icon" href="logo.png" />
     <link rel="apple-touch-icon" href="logo.png" />
-    <meta name="theme-color" content="#161616" />
+    <meta name="theme-color" content="#17181b" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div class="glow" aria-hidden="true"></div>
+
     <header class="topbar">
       <a class="brand" href="#top"><img src="logo.png" alt="" class="brand-logo" />BoxAI</a>
+      <a class="btn small" href="https://github.com/BoxAI-app/boxai">GitHub</a>
     </header>
 
     <main id="top">
@@ -27,18 +30,16 @@
             images you send and shows the HTML it builds. Nothing leaves your PC and no account is needed.
           </p>
           <div class="dl-block">
-            <div class="dl-title">BoxAI is published only on GitHub</div>
             <a id="downloadGithub" class="btn primary big" href="https://github.com/BoxAI-app/boxai">Download From GitHub</a>
-            <p class="gh-note">
-              Windows build: BoxAI.exe · <span data-version>v1.5.0</span>
-            </p>
+            <p class="gh-note">Windows build: BoxAI.exe · <span data-version>v1.5.1</span></p>
           </div>
           <div class="limit-row">
             <p class="limits">No Limits</p>
             <p class="limits">Windows PC only</p>
           </div>
         </div>
-        <div class="hero-panel">
+
+        <div class="hero-panel glass">
           <div class="panel-head">
             <img src="logo.png" alt="" class="panel-logo" />BoxAI
             <span class="panel-run">running</span>
@@ -61,14 +62,31 @@
         </div>
       </section>
 
+      <section class="offer">
+        <div class="offer-card glass">
+          <h2>What We Offer</h2>
+          <p class="offer-text">
+            Free unlimited AI agent that works on your PC. No malware, no virus, open source, trusted AI model.
+          </p>
+          <div class="offer-chips">
+            <span>Free</span>
+            <span>Unlimited</span>
+            <span>No malware</span>
+            <span>No virus</span>
+            <span>Open source</span>
+            <span>Trusted AI model</span>
+          </div>
+        </div>
+      </section>
+
       <section class="block">
         <h2>Do Anything You Want</h2>
         <div class="grid">
-          <div class="card"><h3>Coding that finishes the job</h3><p>Reads the file first, edits the exact lines, then runs it and reports what actually happened.</p></div>
-          <div class="card"><h3>Real file work</h3><p>Create, edit and search files in a folder you choose. Every change shows a diff.</p></div>
-          <div class="card"><h3>Commands you approve</h3><p>Ask every time, or give full access — your call in settings.</p></div>
-          <div class="card"><h3>Live HTML preview</h3><p>Generated pages open in a sandboxed panel with a code tab.</p></div>
-          <div class="card"><h3>Photos in and out</h3><p>Send an image to read it, or ask for a photo and it lands in the chat.</p></div>
+          <div class="card glass"><h3>Coding that finishes the job</h3><p>Reads the file first, edits the exact lines, then runs it and reports what actually happened.</p></div>
+          <div class="card glass"><h3>Real file work</h3><p>Create, edit and search files in a folder you choose. Every change shows a diff.</p></div>
+          <div class="card glass"><h3>Commands you approve</h3><p>Ask every time, or give full access — your call in settings.</p></div>
+          <div class="card glass"><h3>Live HTML preview</h3><p>Generated pages open in a sandboxed panel with a code tab.</p></div>
+          <div class="card glass"><h3>Photos in and out</h3><p>Send an image to read it, or ask for a photo and it lands in the chat.</p></div>
         </div>
       </section>
     </main>
