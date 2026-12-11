@@ -1,6 +1,6 @@
-# BoxAI
+# Vector AI
 
-**Latest version: v1.5.18** · [Release notes](https://github.com/BoxAI-app/boxai/releases/latest) · [Landing page](https://boxai-app.github.io/boxai/)
+**Latest version: v1.5.19** · [Release notes](https://github.com/BoxAI-app/vectorai/releases/latest) · [Landing page](https://boxai-app.github.io/vectorai/)
 
 Windows PC only — there is no phone, tablet or browser version. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. Sign-in is an account on this PC: your name, an email and a password kept only as a salted scrypt hash in your own app data. No server, no API key, and your chats and files never leave the PC.
 
@@ -8,12 +8,12 @@ Windows PC only — there is no phone, tablet or browser version. Everything run
 
 | File | Size | What it is |
 |---|---|---|
-| [BoxAI.exe](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAI.exe) | 106 MB | **For Windows** - the agent: chat, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
+| [VectorAI.exe](https://github.com/BoxAI-app/vectorai/releases/latest/download/VectorAI.exe) | 106 MB | **For Windows** - the agent: chat, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 
 ## First run
 
-1. Install [Ollama](https://ollama.com/download) - BoxAI.exe starts it if it is installed and offers to download it if it is not.
-2. Open BoxAI.exe and create your account: name, email and a password. Tick Remember me and you will not have to sign in again.
+1. Install [Ollama](https://ollama.com/download) - VectorAI.exe starts it if it is installed and offers to download it if it is not.
+2. Open VectorAI.exe and create your account: name, email and a password. Tick Remember me and you will not have to sign in again.
 3. It goes straight into a chat. The left panel groups your chats by date and has a search box; the gear at the bottom holds your name, password change, sign-out, the working folder and the models.
 4. Chats can be renamed, pinned, moved up or deleted from the `...` menu on each row.
 5. The bar under the input picks the answer style: Auto, Thinking or Fast. The strip above it lists every file the agent touched with +/− counts.
