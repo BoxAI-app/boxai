@@ -1,8 +1,8 @@
 # BoxAI
 
-**Latest version: v1.5.1** · [Release notes](https://github.com/BoxAI-app/boxai/releases/latest) · [Landing page](https://boxai-app.github.io/boxai/)
+**Latest version: v1.5.2** · [Release notes](https://github.com/BoxAI-app/boxai/releases/latest) · [Landing page](https://boxai-app.github.io/boxai/)
 
-Windows PC only — there is no phone, tablet or browser version. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. No account, no sign-in, no API key, nothing uploaded.
+Windows PC only — there is no phone, tablet or browser version. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. Sign-in is your email address and a one-time code; no password, no API key, and your chats and files never leave the PC.
 
 ## Download
 
@@ -13,9 +13,10 @@ Windows PC only — there is no phone, tablet or browser version. Everything run
 ## First run
 
 1. Install [Ollama](https://ollama.com/download) - BoxAI.exe starts it if it is installed and offers to download it if it is not.
-2. Open BoxAI.exe. It goes straight into a chat. The gear at the bottom left holds the working folder.
-3. Chats can be renamed, pinned, moved up or deleted from the `...` menu on each row.
-4. The bar under the input picks the answer style: Auto, Thinking or Fast.
+2. Open BoxAI.exe and sign in with your email: it sends a 6-digit code, and the app opens once you type it.
+3. It goes straight into a chat. The gear at the bottom left holds the working folder, the email service key and sign-out.
+4. Chats can be renamed, pinned, moved up or deleted from the `...` menu on each row.
+5. The bar under the input picks the answer style: Auto, Thinking or Fast.
 
 ## Notes
 
