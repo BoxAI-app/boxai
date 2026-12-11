@@ -1,6 +1,6 @@
 # BoxAI
 
-**Latest version: v1.4.0** · [Release notes](https://github.com/BoxAI-app/boxai/releases/latest) · [Landing page](https://boxai-app.github.io/boxai/)
+**Latest version: v1.4.1** · [Release notes](https://github.com/BoxAI-app/boxai/releases/latest) · [Landing page](https://boxai-app.github.io/boxai/)
 
 Three builds: two for Windows, one Android app. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. No account, no sign-in, no API key, nothing uploaded.
 
@@ -8,8 +8,8 @@ Three builds: two for Windows, one Android app. Everything runs on your own PC w
 
 | File | Size | What it is |
 |---|---|---|
-| [BoxAI.exe](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAI.exe) | 105 MB | **For Windows** - the agent: chat, real file editing, terminal commands you approve, web search, image reading, live HTML preview. Settings -> Phone starts the phone server. |
-| [BoxAI.apk](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAI.apk) | 84 KB | **For Android** - install on the phone: real app icon, full screen, no browser bar. Asks once for the PC address, then remembers it. |
+| [BoxAI.exe](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAI.exe) | 106 MB | **For Windows** - the agent: chat, real file editing, terminal commands you approve, web search, image reading, live HTML preview. Settings -> Phone starts the phone server. |
+| [BoxAI.apk](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAI.apk) | 13 MB | **For Android** - install on the phone: real app icon, full screen, no browser bar. Asks once for the PC address, then remembers it. |
 
 One Windows program and one Android app. BoxAI.exe does everything on the PC and, from Settings -> Phone, gives the phone its address; the model never runs on the phone.
 
