@@ -486,12 +486,18 @@ main {
 }
 
 .model-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 16px;
-  max-width: 780px;
+  max-width: 800px;
   margin: 0 auto;
   text-align: left;
+}
+
+.model {
+  flex: 0 1 calc(50% - 8px);
+  min-width: 268px;
 }
 
 .model {
