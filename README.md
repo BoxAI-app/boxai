@@ -2,7 +2,7 @@
 
 **Latest version: v1.5.0** · [Release notes](https://github.com/BoxAI-app/boxai/releases/latest) · [Landing page](https://boxai-app.github.io/boxai/)
 
-One Windows program. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. No account, no sign-in, no API key, nothing uploaded.
+Windows PC only — there is no phone, tablet or browser version. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. No account, no sign-in, no API key, nothing uploaded.
 
 ## Download
 
@@ -20,4 +20,5 @@ One Windows program. Everything runs on your own PC with [Ollama](https://ollama
 ## Notes
 
 - Unsigned builds, so Windows SmartScreen warns once on first launch.
+- Windows PC only: no Android or iOS app, no website version.
 - No token or credit limits anywhere: unlimited by design.
