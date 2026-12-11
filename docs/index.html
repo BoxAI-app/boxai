@@ -23,6 +23,7 @@
         <a href="#features">Features</a>
         <a href="#models">Models</a>
       </nav>
+      <button id="modelInfoBtn" class="btn dark small top-info" type="button">Model info</button>
     </header>
 
     <main id="top">
@@ -187,5 +188,54 @@
       </section>
 
     <footer>BoxAI runs locally with Ollama. Builds are published on GitHub Releases.</footer>
+    <div id="modelInfo" class="sheet" hidden>
+      <div class="sheet-card glass">
+        <div class="sheet-head">
+          <div>
+            <h3>Model info</h3>
+            <p class="sheet-sub">Which model is good at what</p>
+          </div>
+          <button id="modelInfoClose" class="sheet-x" type="button" aria-label="Close">×</button>
+        </div>
+        <div class="table-wrap">
+          <table class="cmp">
+            <thead>
+              <tr><th>Model</th><th>Coding</th><th>Reasoning</th><th>Vision</th><th>Tools</th><th>Speed</th><th>Size</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="mcell"><span class="mtag">qwen3.5:9b</span><span class="mbest">Everyday default</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="yn yes">yes</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td class="msize">7.6 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">qwen3.5:4b</span><span class="mbest">Fast answers, light PC</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td><span class="yn yes">yes</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td class="msize">4.0 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">qwen3.5:27b</span><span class="mbest">Hardest tasks</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="yn yes">yes</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></td><td class="msize">20 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">qwen3:14b</span><span class="mbest">Balanced text work</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="yn no">no</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td class="msize">9.3 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">qwen3-coder:30b</span><span class="mbest">Coding agents</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="yn no">no</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></td><td class="msize">19 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">qwen3-vl:8b</span><span class="mbest">Reading screenshots</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td><span class="yn yes">yes</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td class="msize">6.2 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">deepseek-r1:14b</span><span class="mbest">Step-by-step reasoning</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="yn no">no</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></td><td class="msize">9.0 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">llama3.1:8b</span><span class="mbest">General chat</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td><span class="yn no">no</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td class="msize">4.9 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">gemma3:12b</span><span class="mbest">Images, short tasks</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td><span class="yn yes">yes</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td class="msize">8.2 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">mistral-small3.1:24b</span><span class="mbest">Long context + vision</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="yn yes">yes</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></td><td class="msize">15 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">phi4-mini:3.8b</span><span class="mbest">Oldest hardware</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td><span class="yn no">no</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td class="msize">2.5 GB</td></tr>
+              <tr><td class="mcell"><span class="mtag">gpt-oss:20b</span><span class="mbest">Agentic reasoning</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="yn no">no</span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></td><td class="msize">14 GB</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="sheet-foot">
+          Sizes and vision support are taken from the Ollama library. The bars are guidance for choosing a model,
+          not measured benchmarks. Every model runs locally and is free.
+        </p>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var sheet = document.getElementById('modelInfo');
+        var open = document.getElementById('modelInfoBtn');
+        var close = document.getElementById('modelInfoClose');
+        function show() { sheet.hidden = false; document.body.style.overflow = 'hidden'; }
+        function hide() { sheet.hidden = true; document.body.style.overflow = ''; }
+        open.addEventListener('click', show);
+        close.addEventListener('click', hide);
+        sheet.addEventListener('click', function (e) { if (e.target === sheet) hide(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+      })();
+    </script>
   </body>
 </html>
