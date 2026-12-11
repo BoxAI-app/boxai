@@ -10,7 +10,7 @@ Three builds: two for Windows, one Android app. Everything runs on your own PC w
 |---|---|---|
 | [BoxAI.exe](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAI.exe) | 105 MB | **For Windows** - the agent: chat, real file editing, terminal commands you approve, web search, image reading, live HTML preview. |
 | [BoxAIMobile.exe](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAIMobile.exe) | 105 MB | **For Mobile** - runs on the same PC, starts the phone chat server and shows the address your phone connects to. Chat only: no files, no commands. |
-| [BoxAI.apk](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAI.apk) | 0 MB | **For Android** - install on the phone: real app icon, full screen, no browser bar. Asks once for the PC address, then remembers it. |
+| [BoxAI.apk](https://github.com/BoxAI-app/boxai/releases/latest/download/BoxAI.apk) | 86 KB | **For Android** - install on the phone: real app icon, full screen, no browser bar. Asks once for the PC address, then remembers it. |
 
 The two .exe files run on Windows. BoxAIMobile.exe runs on the PC and hands the phone its address; the model never runs on the phone. BoxAI.apk is the phone side of that pair.
 
