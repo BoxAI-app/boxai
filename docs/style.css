@@ -487,18 +487,20 @@ main {
 
 .model-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(228px, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 780px;
+  margin: 0 auto;
   text-align: left;
 }
 
 .model {
   display: grid;
-  grid-template-columns: 28px auto;
+  grid-template-columns: 30px auto;
   align-items: center;
-  column-gap: 11px;
-  row-gap: 3px;
-  padding: 18px 20px;
+  column-gap: 14px;
+  row-gap: 4px;
+  padding: 22px 24px;
 }
 
 .model-logo {
@@ -512,7 +514,7 @@ main {
 
 .model-tag {
   font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -533,7 +535,7 @@ main {
   grid-column: 2;
   margin: 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 450;
 }
 
@@ -566,6 +568,11 @@ footer {
 
   .offer-card {
     padding: 36px 22px;
+  }
+
+  .model-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
   }
 
   .track span {
