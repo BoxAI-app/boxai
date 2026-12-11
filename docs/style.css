@@ -51,9 +51,9 @@ body {
   align-items: center;
   gap: 11px;
   color: var(--ink);
-  font-size: 22px;
+  font-size: 21px;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.05em;
   text-decoration: none;
 }
 
@@ -91,7 +91,8 @@ body {
 .btn {
   font: inherit;
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 650;
+  letter-spacing: -0.02em;
   color: var(--ink);
   background: rgba(255, 255, 255, 0.55);
   border: 1px solid rgba(22, 23, 26, 0.09);
@@ -110,10 +111,6 @@ body {
 .btn:hover {
   border-color: var(--strong);
   transform: translateY(-1px);
-}
-
-.btn.ghost {
-  background: rgba(255, 255, 255, 0.35);
 }
 
 .btn.dark {
@@ -169,21 +166,23 @@ main {
 }
 
 .eyebrow {
-  margin: 0 0 20px;
+  margin: 0 0 22px;
   color: var(--muted);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.2em;
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.26em;
   text-transform: uppercase;
 }
 
 .hero h1 {
-  margin: 0 auto 22px;
-  max-width: 16ch;
-  font-size: clamp(46px, 7.4vw, 86px);
+  margin: 0 auto 24px;
+  max-width: 1000px;
+  font-size: clamp(47px, 6.1vw, 82px);
   font-weight: 700;
-  line-height: 1.02;
-  letter-spacing: -0.035em;
+  line-height: 1.04;
+  letter-spacing: -0.072em;
+  text-wrap: balance;
 }
 
 .fade {
@@ -191,11 +190,13 @@ main {
 }
 
 .lede {
-  margin: 0 auto 34px;
-  max-width: 62ch;
+  margin: 0 auto 36px;
+  max-width: 66ch;
   color: var(--muted);
   font-size: 20px;
-  font-weight: 500;
+  font-weight: 450;
+  line-height: 1.68;
+  text-wrap: pretty;
 }
 
 .cta-row {
@@ -209,7 +210,9 @@ main {
 
 .gh-note {
   color: var(--muted);
-  font-size: 14px;
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  font-size: 13px;
+  letter-spacing: 0.01em;
 }
 
 .limit-row {
@@ -353,9 +356,13 @@ main {
 }
 
 .track span {
-  font-size: 30px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.track .fade {
+  font-weight: 300;
 }
 
 .track i {
@@ -382,17 +389,22 @@ main {
 }
 
 .offer-card h2 {
-  margin: 0 0 16px;
-  font-size: clamp(34px, 5vw, 52px);
-  font-weight: 700;
-  letter-spacing: -0.035em;
+  margin: 0 0 18px;
+  font-size: clamp(38px, 4.8vw, 62px);
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -0.06em;
+  text-wrap: balance;
 }
 
 .offer-text {
-  margin: 0 auto 30px;
-  max-width: 42ch;
-  font-size: 22px;
-  font-weight: 600;
+  margin: 0 auto 32px;
+  max-width: 44ch;
+  font-size: 23px;
+  font-weight: 550;
+  line-height: 1.6;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
 }
 
 .offer-chips {
@@ -419,10 +431,12 @@ main {
 }
 
 .block h2 {
-  margin: 0 0 28px;
-  font-size: clamp(30px, 4vw, 44px);
-  font-weight: 700;
-  letter-spacing: -0.035em;
+  margin: 0 0 30px;
+  font-size: clamp(38px, 4.8vw, 62px);
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -0.06em;
+  text-wrap: balance;
 }
 
 .grid {
@@ -444,16 +458,19 @@ main {
 }
 
 .card h3 {
-  margin: 0 0 8px;
-  font-size: 18px;
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  margin: 0 0 9px;
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: -0.035em;
 }
 
 .card p {
   margin: 0;
   color: var(--muted);
   font-size: 16px;
+  font-weight: 450;
+  line-height: 1.62;
+  text-wrap: pretty;
 }
 
 footer {
