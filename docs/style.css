@@ -139,6 +139,12 @@ main {
   letter-spacing: 0;
 }
 
+.limit-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 .limits {
   display: inline-flex;
   align-items: center;
