@@ -1,6 +1,6 @@
 # BoxAI
 
-**Latest version: v1.5.4** · [Release notes](https://github.com/BoxAI-app/boxai/releases/latest) · [Landing page](https://boxai-app.github.io/boxai/)
+**Latest version: v1.5.5** · [Release notes](https://github.com/BoxAI-app/boxai/releases/latest) · [Landing page](https://boxai-app.github.io/boxai/)
 
 Windows PC only — there is no phone, tablet or browser version. Everything runs on your own PC with [Ollama](https://ollama.com) and the `qwen3.5:9b` model. Sign-in is your email address and a one-time code; no password, no API key, and your chats and files never leave the PC.
 
